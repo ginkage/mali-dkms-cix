@@ -840,4 +840,10 @@ static inline struct file *kbase_shmem_file_setup_compat(const char *name, loff_
 	kbase_shmem_file_setup_compat((name), (size), (flags))
 #endif
 
+#if (KERNEL_VERSION(7, 4, 0) <= LINUX_VERSION_CODE)
+/* PG_private was removed: PagePrivate() now tests page->private. */
+#define SetPagePrivate(page) do { (void)(page); } while (0)
+#define ClearPagePrivate(page) do { (void)(page); } while (0)
+#endif
+
 #endif /* _VERSION_COMPAT_DEFS_H_ */
