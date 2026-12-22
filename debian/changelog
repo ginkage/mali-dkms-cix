@@ -1,3 +1,9 @@
+cix-gpu-kmd (1.0.0+cix3) resolute; urgency=medium
+
+  * Build on 7.4: SetPagePrivate() and ClearPagePrivate() are gone.
+
+ -- Ivan Podogov <ginkage.uk@gmail.com>  Tue, 22 Dec 2026 11:51:16 +0000
+
 cix-gpu-kmd (1.0.0+cix2) resolute; urgency=medium
 
   * Add the low32 alias ioctl (KBASE_IOCTL_MEM_LOW32_ALIAS_CREATE) from
